@@ -19,7 +19,7 @@ Repositori ini berisi aplikasi website untuk melakukan **backup data anggota ke 
 
 ## Struktur folder yang direkomendasikan
 
-'''
+``` 
 data/
 ├── README.md            # Dokumentasi proyek
 ├── index.html           # Halaman utama website
@@ -29,7 +29,7 @@ data/
 │   └─ machine.js
 ├── foto-anggota/       # Tempat menyimpan seluruh foto
 ├── assets/
-'''
+```
 
 ## Bahasa dan teknologi
 
@@ -47,8 +47,8 @@ Untuk menjalankan website statis, buka `index.html` melalui browser. Penggunaan 
 
 ## CRUD database
 
-- Website terhubung dengan spreadsheets data anggota pada drive Ilakum
-- Pengisian kolom Nama Anggota tidak boleh terdapat karakter " ' "
+- Website terhubung dengan spreadsheets data anggota pada drive Ilakum.
+- Pengisian kolom Nama Anggota tidak boleh terdapat karakter ` ' `.
   Contoh:
   Sa'ad     # Tidak
   Saad      # Ya
